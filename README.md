@@ -13,7 +13,7 @@ AISE 4010 - Lab Section 3, Group 2. Predict the next hour of freeway occupancy f
 Use Python with TensorFlow support and JupyterLab, VS Code notebooks or Google Colab. A GPU runtime is recommended for the Transformer search.
 
 ```bash
-python -m pip install jupyterlab numpy pandas matplotlib scikit-learn statsmodels tensorflow
+python -m pip install -r requirements.txt
 jupyter lab
 ```
 
